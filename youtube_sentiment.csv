@@ -1,0 +1,82 @@
+comment,sentiment
+"This video is very useful",Positive
+"Excellent explanation",Positive
+"I really enjoyed this video",Positive
+"Very informative content",Positive
+"Superb video",Positive
+"Wonderful explanation",Positive
+"Good work by the creator",Positive
+"Very nice video",Positive
+"Awesome content",Positive
+"Thank you for sharing this",Positive
+"I learned many new things",Positive
+"This is a helpful tutorial",Positive
+"Very clear explanation",Positive
+"Keep up the good work",Positive
+"One of the best videos",Positive
+"Fantastic presentation",Positive
+"Really impressive work",Positive
+"Beautifully explained",Positive
+"Very interesting topic",Positive
+"Great job",Positive
+"This video helped me a lot",Positive
+"Useful information",Positive
+"Nice presentation",Positive
+"Well explained topic",Positive
+"Excellent work",Positive
+"Very bad video",Negative
+"I did not like this video",Negative
+"Worst explanation ever",Negative
+"Very boring content",Negative
+"Completely useless video",Negative
+"Poor quality video",Negative
+"The explanation is confusing",Negative
+"This was a waste of time",Negative
+"Incorrect information",Negative
+"Not helpful at all",Negative
+"Very disappointing content",Negative
+"The audio quality is terrible",Negative
+"Bad presentation",Negative
+"I expected much better",Negative
+"Too much unnecessary information",Negative
+"This video is misleading",Negative
+"Poorly explained topic",Negative
+"Not worth watching",Negative
+"Very frustrating to watch",Negative
+"The content is outdated",Negative
+"I learned nothing from this",Negative
+"Too confusing to understand",Negative
+"Terrible explanation",Negative
+"Not interesting at all",Negative
+"Very poor work",Negative
+"This video needs improvement",Negative
+"The video is okay",Neutral
+"Nothing special about this video",Neutral
+"It is an ordinary video",Neutral
+"The content is average",Neutral
+"I have no opinion about this",Neutral
+"The video is neither good nor bad",Neutral
+"It was an average explanation",Neutral
+"Some information was provided",Neutral
+"The presentation was normal",Neutral
+"It is a basic tutorial",Neutral
+"The video covers the topic",Neutral
+"I watched the entire video",Neutral
+"The content is simple",Neutral
+"It has some useful points",Neutral
+"The video is quite ordinary",Neutral
+"Nothing new in this video",Neutral
+"The length is reasonable",Neutral
+"The topic is discussed briefly",Neutral
+"It contains basic information",Neutral
+"The explanation is acceptable",Neutral
+"I have mixed feelings about this",Neutral
+"The video is available online",Neutral
+"The creator discusses the topic",Neutral
+"This is a general introduction",Neutral
+"The video has several sections",Neutral
+"The topic is familiar to me",Neutral
+"The information is presented normally",Neutral
+"The video is of average length",Neutral
+"I watched it once",Neutral
+"This is a standard explanation",Neutral
